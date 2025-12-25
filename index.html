@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Material Selection Guide for CNC Machining Projects</title>
+  <meta name="description" content="A practical material selection guide for CNC machining projects, covering metals, plastics, composites, cost-performance tradeoffs, and design optimization for precision manufacturing." />
+  <meta name="keywords" content="cnc machining materials, material selection for cnc machining, machining material guide, metal vs plastic cnc machining, machinability comparison" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #0d1117;
+      --bg-card: #111827;
+      --text-main: #e5e7eb;
+      --text-muted: #9ca3af;
+      --h2-color: #38bdf8;
+      --h3-color: #2dd4bf;
+      --grad-start: #1e40af;
+      --grad-end: #2563eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.7;
+    }
+
+    main {
+      max-width: 1120px;
+      margin: auto;
+      padding: 50px 20px 90px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, var(--grad-start), var(--grad-end));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 44px;
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      border-radius: 12px;
+      padding: 30px;
+      margin-bottom: 34px;
+      box-shadow:
+        0 0 0 1px rgba(255,255,255,0.04),
+        0 14px 34px rgba(0,0,0,0.65);
+      animation: fadeUp 0.9s ease both;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .section-header {
+      background: rgba(255,255,255,0.05);
+      border-radius: 8px;
+      padding: 12px 18px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.65rem;
+      color: var(--h2-color);
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 1.25rem;
+      color: var(--h3-color);
+    }
+
+    p {
+      margin-bottom: 14px;
+    }
+
+    a {
+      color: #60a5fa;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    details summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--h2-color);
+      margin-bottom: 10px;
+    }
+
+    details {
+      margin-bottom: 16px;
+    }
+
+    .outline a {
+      display: block;
+      padding: 6px 0;
+      font-size: 0.95rem;
+      color: #93c5fd;
+    }
+
+    .outline a:hover {
+      color: #bfdbfe;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2.3rem;
+      }
+      .card {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <h1>Material Selection Guide for CNC Machining Projects</h1>
+
+  <section class="card outline">
+    <details open>
+      <summary>Content Outline</summary>
+      <a href="#introduction">Introduction</a>
+      <a href="#importance">Why Material Selection Matters in CNC Machining</a>
+      <a href="#factors">Key Factors Influencing Material Choice</a>
+      <a href="#metals">Common Metals for CNC Machining</a>
+      <a href="#aluminum">Aluminum Alloys</a>
+      <a href="#steel">Steel & Stainless Steel</a>
+      <a href="#brass">Brass & Copper</a>
+      <a href="#titanium">Titanium</a>
+      <a href="#plastics">Plastics & Polymers in CNC Machining</a>
+      <a href="#composites">Composite & Specialty Materials</a>
+      <a href="#balance">Balancing Cost, Performance & Machinability</a>
+      <a href="#design">Design Tips for Material Optimization</a>
+      <a href="#industry">Industry-Specific Material Selection Examples</a>
+      <a href="#faqs">FAQs</a>
+      <a href="#conclusion">Conclusion</a>
+    </details>
+  </section>
+
+  <section id="introduction" class="card">
+    <div class="section-header"><h2>Introduction</h2></div>
+    <p>Material selection is one of the most critical decisions in any CNC machining project.</p>
+    <p>The right material determines not only part performance, but also machining efficiency and overall cost.</p>
+    <p>Manufacturers often rely on experienced <a href="https://proleantech.com/cnc-machining/">cnc machining services</a> to evaluate material tradeoffs early in the design stage.</p>
+    <p>This guide explains how to select materials that balance functionality, manufacturability, and budget.</p>
+  </section>
+
+  <section id="importance" class="card">
+    <div class="section-header"><h2>Why Material Selection Matters in CNC Machining</h2></div>
+    <p>Different materials respond very differently to cutting forces and heat.</p>
+    <p>Some machine quickly with excellent surface finish, while others require slower feeds and specialized tooling.</p>
+    <p>Material choice directly affects cycle time, tool wear, and part accuracy.</p>
+    <p>Poor material decisions can increase scrap rates and production delays.</p>
+  </section>
+
+  <section id="factors" class="card">
+    <div class="section-header"><h2>Key Factors Influencing Material Choice</h2></div>
+    <p>Mechanical strength, hardness, and wear resistance define part durability.</p>
+    <p>Thermal properties influence heat buildup during machining.</p>
+    <p>Corrosion resistance is essential for harsh environments.</p>
+    <p>Availability and material cost also shape practical selection decisions.</p>
+  </section>
+
+  <section id="metals" class="card">
+    <div class="section-header"><h2>Common Metals for CNC Machining</h2></div>
+    <p>Metals are widely used due to their strength, stability, and versatility.</p>
+    <p>Each metal family offers unique advantages depending on application needs.</p>
+    <p>Understanding machinability differences helps avoid unnecessary complications.</p>
+    <p>The following sections highlight commonly used CNC machining metals.</p>
+  </section>
+
+  <section id="aluminum" class="card">
+    <div class="section-header"><h3>Aluminum Alloys</h3></div>
+    <p>Aluminum alloys are among the most popular CNC machining materials.</p>
+    <p>They offer excellent machinability and favorable strength-to-weight ratios.</p>
+    <p>Grades like 6061 and 7075 are widely used across industries.</p>
+    <p>Aluminum is ideal for lightweight, high-precision components.</p>
+  </section>
+
+  <section id="steel" class="card">
+    <div class="section-header"><h3>Steel & Stainless Steel</h3></div>
+    <p>Steel provides high strength and durability for load-bearing parts.</p>
+    <p>Carbon steels are cost-effective and easy to source.</p>
+    <p>Stainless steel adds corrosion resistance for demanding environments.</p>
+    <p>Machining steel requires careful control of speeds and tooling.</p>
+  </section>
+
+  <section id="brass" class="card">
+    <div class="section-header"><h3>Brass & Copper</h3></div>
+    <p>Brass machines easily and produces excellent surface finishes.</p>
+    <p>It is commonly used for fittings, valves, and electrical components.</p>
+    <p>Copper offers superior electrical and thermal conductivity.</p>
+    <p>However, copper’s softness can complicate chip control.</p>
+  </section>
+
+  <section id="titanium" class="card">
+    <div class="section-header"><h3>Titanium</h3></div>
+    <p>Titanium provides exceptional strength and corrosion resistance.</p>
+    <p>It is widely used in aerospace and medical applications.</p>
+    <p>Machining titanium generates significant heat.</p>
+    <p>Special tooling and slower cutting speeds are essential.</p>
+  </section>
+
+  <section id="plastics" class="card">
+    <div class="section-header"><h2>Plastics & Polymers in CNC Machining</h2></div>
+    <p>Plastics offer lightweight and corrosion-resistant alternatives to metals.</p>
+    <p>Materials like Delrin, Nylon, and PEEK are commonly machined.</p>
+    <p>They are ideal for electrical insulation and low-friction applications.</p>
+    <p>Thermal expansion must be considered during precision machining.</p>
+  </section>
+
+  <section id="composites" class="card">
+    <div class="section-header"><h2>Composite & Specialty Materials</h2></div>
+    <p>Composite materials combine strength with lightweight performance.</p>
+    <p>Carbon fiber and glass-filled polymers are increasingly used.</p>
+    <p>Machining composites requires dust control and specialized tooling.</p>
+    <p>These materials are often chosen for advanced engineering applications.</p>
+  </section>
+
+  <section id="balance" class="card">
+    <div class="section-header"><h2>Balancing Cost, Performance & Machinability</h2></div>
+    <p>High-performance materials often increase machining cost.</p>
+    <p>Simpler materials may meet requirements at lower expense.</p>
+    <p>Evaluating functional needs prevents over-engineering.</p>
+    <p>The best choice balances performance with efficient production.</p>
+  </section>
+
+  <section id="design" class="card">
+    <div class="section-header"><h2>Design Tips for Material Optimization</h2></div>
+    <p>Design parts with uniform wall thickness where possible.</p>
+    <p>Avoid unnecessary tight tolerances in difficult materials.</p>
+    <p>Select materials that align with available tooling.</p>
+    <p>Early material decisions reduce redesign cycles.</p>
+  </section>
+
+  <section id="industry" class="card">
+    <div class="section-header"><h2>Industry-Specific Material Selection Examples</h2></div>
+    <p>Aerospace favors aluminum, titanium, and high-strength alloys.</p>
+    <p>Medical devices often use stainless steel and biocompatible plastics.</p>
+    <p>Automotive applications balance cost and durability.</p>
+    <p>Electronics rely heavily on plastics and copper alloys.</p>
+  </section>
+
+  <section id="faqs" class="card">
+    <div class="section-header"><h2>FAQs</h2></div>
+
+    <details>
+      <summary>What is the easiest material to machine?</summary>
+      <p>Aluminum alloys are generally the easiest to machine.</p>
+    </details>
+
+    <details>
+      <summary>Are plastics suitable for precision CNC machining?</summary>
+      <p>Yes, many engineering plastics support tight tolerances.</p>
+    </details>
+
+    <details>
+      <summary>Why is titanium difficult to machine?</summary>
+      <p>Its low thermal conductivity causes heat buildup.</p>
+    </details>
+
+    <details>
+      <summary>Can one material fit all applications?</summary>
+      <p>No, material selection must match functional requirements.</p>
+    </details>
+  </section>
+
+  <section id="conclusion" class="card">
+    <div class="section-header"><h2>Conclusion</h2></div>
+    <p>Material selection defines the success of CNC machining projects.</p>
+    <p>Understanding machinability, cost, and performance is essential.</p>
+    <p>By working with reliable <a href="https://proleantech.com/cnc-machining/">cnc machining services</a>, engineers make informed material decisions.</p>
+    <p>The right material ensures quality, efficiency, and long-term reliability.</p>
+  </section>
+
+</main>
+</body>
+</html>
